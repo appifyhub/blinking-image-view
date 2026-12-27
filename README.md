@@ -1,6 +1,6 @@
 Blinker View for Android
 =============
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License](https://img.shields.io/badge/License-OANAT--1.0-FA3080?logo=github&logoColor=white)](https://github.com/appifyhub/oanat-license)
 [![Build Status](https://travis-ci.org/milosmns/blinking-image-view.svg?branch=master)](https://travis-ci.org/milosmns/blinking-image-view)
 ![Latest Version](https://img.shields.io/bintray/v/milosmns/maven/blinkerview?color=dk_green&label=Latest%20version&logo=gradle)
 
